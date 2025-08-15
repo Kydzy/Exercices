@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_print_alphabet.c                                :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: kydzy <kydzy@student.42.fr>                +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/08/15 17:06:35 by kydzy             #+#    #+#             */
+/*   Updated: 2025/08/15 17:14:06 by kydzy            ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include <unistd.h>
 
 void	ft_print_alphabet(void)
@@ -5,14 +17,14 @@ void	ft_print_alphabet(void)
 	char	c;
 
 	c = 'a';
-	while(c <= 'z')
+	while (c <= 'z')
 	{
 		write(1, &c, 1);
 		c++;
 	}
 }
 
-int	main(void)
-{
-	ft_print_alphabet();
-}
+// int	main(void)
+// {
+// 	ft_print_alphabet();
+// }

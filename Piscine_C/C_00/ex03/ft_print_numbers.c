@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_print_numbers.c                                 :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: kydzy <kydzy@student.42.fr>                +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/08/15 17:06:48 by kydzy             #+#    #+#             */
+/*   Updated: 2025/08/15 17:14:22 by kydzy            ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include <unistd.h>
 
 void	ft_print_numbers(void)
@@ -5,14 +17,14 @@ void	ft_print_numbers(void)
 	char	c;
 
 	c = '0';
-	while(c <= '9')
+	while (c <= '9')
 	{
 		write(1, &c, 1);
 		c++;
 	}
 }
 
-int	main(void)
-{
-	ft_print_numbers();
-}
+// int	main(void)
+// {
+// 	ft_print_numbers();
+// }

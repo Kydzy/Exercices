@@ -1,18 +1,25 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_print_reverse_alphabet.c                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: kydzy <kydzy@student.42.fr>                +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/08/15 17:06:39 by kydzy             #+#    #+#             */
+/*   Updated: 2025/08/15 17:18:22 by kydzy            ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include <unistd.h>
 
-void	ft_print_alphabet(void)
+void	ft_print_reverse_alphabet(void)
 {
 	char	c;
 
 	c = 'z';
-	while(c >= 'a')
+	while (c >= 'a')
 	{
 		write(1, &c, 1);
 		c--;
 	}
-}
-
-int	main(void)
-{
-	ft_print_alphabet();
 }
