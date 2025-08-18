@@ -38,9 +38,9 @@ void	ft_print_comb2(void)
 		while (b1 <= '9')
 		{
 			a2 = a1;
+			b2 = b1 + 1;
 			while (a2 <= '9')
 			{
-				b2 = b1 + 1;
 				while (b2 <= '9')
 				{
 					if (a1 == a2 && b1 == b2)
@@ -53,6 +53,7 @@ void	ft_print_comb2(void)
 						b2++;
 					}
 				}
+				b2 = '0';
 				a2++;
 			}
 			b1++;
